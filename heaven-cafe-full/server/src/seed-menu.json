@@ -1,0 +1,298 @@
+[
+  {
+    "id": 27,
+    "name": "Scrambled Eggs",
+    "description": "Eggs, tomato, green pepper, onion",
+    "price": 160.0,
+    "image": "/uploads/menu-images/27-scrambled-eggs.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 28,
+    "name": "Omelet",
+    "description": "Eggs, onion, green pepper, tomato",
+    "price": 170.0,
+    "image": "/uploads/menu-images/28-omelet.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 29,
+    "name": "Special Omelet",
+    "description": "Eggs, chopped meat, cheese, tomato, green pepper, onion, salt, oil",
+    "price": 190.0,
+    "image": "/uploads/menu-images/29-special-omelet.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 30,
+    "name": "Spinach Omelet",
+    "description": "Eggs, onion, green pepper, tomato, spinach",
+    "price": 160.0,
+    "image": "/uploads/menu-images/30-spinach-omelet.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 31,
+    "name": "Egg Sauce",
+    "description": "Egg, tomato sauce, salt, oil, green pepper",
+    "price": 180.0,
+    "image": "/uploads/menu-images/31-egg-sauce.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 32,
+    "name": "Vegetable Wrap",
+    "description": "Cooked vegetables, chapati, french fries, ketchup",
+    "price": 180.0,
+    "image": "/uploads/menu-images/32-vegetable-wrap.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 33,
+    "name": "Tuna Wrap",
+    "description": "Meat, cheese, mayonnaise, chapati, french fries, ketchup",
+    "price": 305.0,
+    "image": "/uploads/menu-images/33-tuna-wrap.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 34,
+    "name": "Special Wrap",
+    "description": "Egg, tomato sauce, salt, oil, green pepper",
+    "price": 330.0,
+    "image": "/uploads/menu-images/34-special-wrap.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 35,
+    "name": "Chechebsa",
+    "description": "Flour, salt, onion, sugar, honey, spicy",
+    "price": 185.0,
+    "image": "/uploads/menu-images/35-chechebsa.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 36,
+    "name": "Red Teff Chechebsa",
+    "description": "Teff flour, salt, sugar, spicy",
+    "price": 180.0,
+    "image": "/uploads/menu-images/36-red-teff-chechebsa.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 37,
+    "name": "Special Chechebsa",
+    "description": "Teff flour, flour, egg, yogurt, avocado, honey",
+    "price": 220.0,
+    "image": "/uploads/menu-images/37-special-chechebsa.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 38,
+    "name": "Fetira",
+    "description": "Flour, honey",
+    "price": 150.0,
+    "image": "/uploads/menu-images/38-fetira.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 39,
+    "name": "Special Fetira",
+    "description": "Special flour, honey",
+    "price": 170.0,
+    "image": "/uploads/menu-images/39-special-fetira.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 40,
+    "name": "Pancake",
+    "description": "Traditional pancake",
+    "price": 160.0,
+    "image": "/uploads/menu-images/40-pancake.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 41,
+    "name": "Boiled Egg",
+    "description": "Boiled egg",
+    "price": 110.0,
+    "image": "/uploads/menu-images/41-boiled-egg.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 42,
+    "name": "Egg with Meat",
+    "description": "Egg with meat",
+    "price": 240.0,
+    "image": "/uploads/menu-images/42-egg-with-meat.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 43,
+    "name": "Full",
+    "description": "Full breakfast",
+    "price": 110.0,
+    "image": "/uploads/menu-images/43-full.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 44,
+    "name": "Special Full",
+    "description": "Special full breakfast",
+    "price": 160.0,
+    "image": "/uploads/menu-images/44-special-full.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 45,
+    "name": "Fasting Special Full",
+    "description": "Fasting full breakfast",
+    "price": 130.0,
+    "image": "/uploads/menu-images/45-fasting-special-full.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 46,
+    "name": "Dulet",
+    "description": "Traditional dulet",
+    "price": 260.0,
+    "image": "/uploads/menu-images/46-dulet.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 47,
+    "name": "Lamb Tibs",
+    "description": "Lamb meat, onion, garlic, green pepper, rosemary, served with injera or bread",
+    "price": 355.0,
+    "image": "/uploads/menu-images/47-lamb-tibs.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 48,
+    "name": "Special Lamb Tibs",
+    "description": "Lamb meat, onion, garlic, rosemary, boiled egg, habesha gomen, served with injera or bread",
+    "price": 390.0,
+    "image": "/uploads/menu-images/48-special-lamb-tibs.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 49,
+    "name": "Tibs Firfir",
+    "description": "Lamb meat, onion, garlic, rosemary, mixed with injera",
+    "price": 290.0,
+    "image": "/uploads/menu-images/49-tibs-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 50,
+    "name": "Special Tibs Firfir",
+    "description": "Lamb meat, boiled egg, garlic, onion, green pepper, injera",
+    "price": 330.0,
+    "image": "/uploads/menu-images/50-special-tibs-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 51,
+    "name": "Quanta Firfir",
+    "description": "Fried meat, tomato sauce, spicy, egg, injera",
+    "price": 280.0,
+    "image": "/uploads/menu-images/51-quanta-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 52,
+    "name": "Special Quanta Firfir",
+    "description": "Fried meat, boiled egg, tomato sauce, garlic, injera, ayib, yogurt",
+    "price": 310.0,
+    "image": "/uploads/menu-images/52-special-quanta-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 53,
+    "name": "Meat Firfir",
+    "description": "Meat, garlic, onion, spicy, injera",
+    "price": 245.0,
+    "image": "/uploads/menu-images/53-meat-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 54,
+    "name": "Special Meat Firfir",
+    "description": "Meat, boiled egg, ayib, yogurt, habesha gomen, injera",
+    "price": 285.0,
+    "image": "/uploads/menu-images/54-special-meat-firfir.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 55,
+    "name": "Dirkosh Firfir with Meat",
+    "description": "Dried injera mixed with meat",
+    "price": 270.0,
+    "image": "/uploads/menu-images/55-dirkosh-firfir-with-meat.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 56,
+    "name": "Dirkosh Firfir with Quanta",
+    "description": "Dried injera mixed with quanta",
+    "price": 300.0,
+    "image": "/uploads/menu-images/56-dirkosh-firfir-with-quanta.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 57,
+    "name": "Shiro Bozena",
+    "description": "Shiro stew with meat",
+    "price": 215.0,
+    "image": "/uploads/menu-images/57-shiro-bozena.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 58,
+    "name": "Grilled Tibs",
+    "description": "Grilled lamb meat",
+    "price": 215.0,
+    "image": "/uploads/menu-images/58-grilled-tibs.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 59,
+    "name": "Kitfo",
+    "description": "Chopped meat, butter, spicy, ayib, gomen, served with injera and bread",
+    "price": 450.0,
+    "image": "/uploads/menu-images/59-kitfo.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 60,
+    "name": "Special Kitfo",
+    "description": "Chopped meat, butter, spicy, ayib, gomen, served with injera and bread",
+    "price": 550.0,
+    "image": "/uploads/menu-images/60-special-kitfo.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 61,
+    "name": "Gomen with Meat",
+    "description": "Gomen with chopped meat, butter, spicy, ayib",
+    "price": 210.0,
+    "image": "/uploads/menu-images/61-gomen-with-meat.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 62,
+    "name": "Heaven Special",
+    "description": "Kitfo, lamb tibs, minchet, rice with meat, habesha gomen, ayib, yogurt, bego ugurl, quanta firfir",
+    "price": 2100.0,
+    "image": "/uploads/menu-images/62-heaven-special.jpg",
+    "category": "Dinner"
+  },
+  {
+    "id": 63,
+    "name": "Kikil",
+    "description": "Traditional kikil stew",
+    "price": 250.0,
+    "image": "/uploads/menu-images/63-kikil.jpg",
+    "category": "Dinner"
+  }
+]
