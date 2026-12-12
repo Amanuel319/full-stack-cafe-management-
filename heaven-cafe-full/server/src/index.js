@@ -21,7 +21,7 @@ if (!process.env.JWT_SECRET) {
 
 const app = express();
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-
+app.set("trust proxy", 1);
 // Security headers
 app.use(
   helmet({
