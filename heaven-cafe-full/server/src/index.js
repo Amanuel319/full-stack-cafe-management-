@@ -20,8 +20,8 @@ if (!process.env.JWT_SECRET) {
 }
 
 const app = express();
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
 app.set("trust proxy", 1);
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // Security headers
 app.use(
   helmet({
@@ -32,18 +32,24 @@ app.use(
 );
 
 // CORS CONFIGURATION
+
 const allowedOrigins = [
   "http://localhost:5173",
   "https://full-stack-cafe-management.vercel.app",
-  "https://full-stack-cafe-management-del7hng7f.vercel.app",
-  "https://full-stack-cafe-management-r8rukijra.vercel.app"
 ];
 
 app.use(
   cors({
     origin: (origin, callback) => {
-      // Allow requests without an Origin header (such as health checks)
-      if (!origin || allowedOrigins.includes(origin)) {
+      if (!origin) {
+        return callback(null, true);
+      }
+
+      const isAllowed =
+        allowedOrigins.includes(origin) ||
+        /^https:\/\/full-stack-cafe-management-[a-z0-9-]+\.vercel\.app$/.test(origin);
+
+      if (isAllowed) {
         return callback(null, true);
       }
 
@@ -55,6 +61,7 @@ app.use(
     allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
+
 
 // Body parsing
 app.use(express.json({ limit: "1mb" }));
