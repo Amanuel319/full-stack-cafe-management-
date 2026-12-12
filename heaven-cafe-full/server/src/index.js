@@ -36,6 +36,7 @@ const allowedOrigins = [
   "http://localhost:5173",
   "https://full-stack-cafe-management.vercel.app",
   "https://full-stack-cafe-management-del7hng7f.vercel.app",
+  "https://full-stack-cafe-management-r8rukijra.vercel.app"
 ];
 
 app.use(
