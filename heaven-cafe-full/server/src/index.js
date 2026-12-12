@@ -33,34 +33,24 @@ app.use(
 
 // CORS CONFIGURATION
 
+
 const allowedOrigins = [
   "http://localhost:5173",
   "https://full-stack-cafe-management.vercel.app",
+  "https://full-stack-cafe-management-omrs7o9jq.vercel.app"
 ];
 
-app.use(
-  cors({
-    origin: (origin, callback) => {
-      if (!origin) {
-        return callback(null, true);
-      }
+app.use(cors({
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.includes(origin)) {
+      return callback(null, true);
+    }
 
-      const isAllowed =
-        allowedOrigins.includes(origin) ||
-        /^https:\/\/full-stack-cafe-management-[a-z0-9-]+\.vercel\.app$/.test(origin);
-
-      if (isAllowed) {
-        return callback(null, true);
-      }
-
-      console.log("CORS blocked origin:", origin);
-      return callback(null, false);
-    },
-    credentials: true,
-    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-  })
-);
+    console.log("CORS blocked origin:", origin);
+    return callback(new Error("Not allowed by CORS"));
+  },
+  credentials: true
+}));
 
 
 // Body parsing
